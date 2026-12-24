@@ -111,9 +111,9 @@
   "signals": [
     {"id": "SPARKADV", "path": "Engine.Generic", "fmt": { "len": 8, "max": 63.5, "min": -64, "div": 2, "add": -64, "unit": "degrees" }, "name": "Timing advance", "description": "Ignition timing spark advance for the first cylinder. Measured in degrees before dead center. Minus is degrees before dead center, positive is degrees after."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "0F"}, "freq": 0.25,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "0F"}, "freq": 1,
   "signals": [
-    {"id": "IAT", "path": "Engine.Generic", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature"}
+    {"id": "IAT", "path": "Engine.Generic", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "10"}, "freq": 0.25,
   "signals": [
@@ -455,7 +455,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "46"}, "freq": 15,
   "signals": [
-    {"id": "AAT", "path": "Climate.Generic", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
+    {"id": "AAT", "path": "Climate.Generic", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "nullmax": 215, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "47"}, "freq": 0.25,
   "signals": [
@@ -740,6 +740,15 @@
     {"id": "ICP_B_CMD",     "path": "Engine.Generic",          "fmt": {"bix": 40, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Commanded injection control pressure B"},
     {"id": "ICP_B",         "path": "Engine.Generic",          "fmt": {"bix": 56, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Injection control pressure B"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "6F"}, "freq": 0.25,
+  "signals": [
+    {"id": "TCB_CINP_WR_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 4,  "len": 1, "max": 1,   "unit": "noyes"      }, "name": "Turbo B compressor inlet pressure wide range supported", "hidden": true},
+    {"id": "TCA_CINP_WR_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1, "max": 1,   "unit": "noyes"      }, "name": "Turbo A compressor inlet pressure wide range supported", "hidden": true},
+    {"id": "TCB_CINP_SUP",    "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1, "max": 1,   "unit": "noyes"      }, "name": "Turbo B compressor inlet pressure supported",            "hidden": true},
+    {"id": "TCA_CINP_SUP",    "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1, "max": 1,   "unit": "noyes"      }, "name": "Turbo A compressor inlet pressure supported",            "hidden": true},
+    {"id": "TCA_CINP",        "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Turbo A compressor inlet pressure"},
+    {"id": "TCB_CINP",        "path": "Engine.Generic",          "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Turbo B compressor inlet pressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "70"}, "freq": 0.25,
   "signals": [
     {"id": "BP_B_SUP",     "path": "Engine.Generic.Internal", "fmt": {"bix": 2,  "len": 1,  "max": 1,                     "unit": "noyes"      }, "name": "Boost pressure B control status supported", "hidden": true},
@@ -899,6 +908,13 @@
     {"id": "DPF2_INT",      "path": "Engine.Generic",          "fmt": {"bix": 40, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Particulate filter bank 2 inlet temperature"},
     {"id": "DPF2_OUTT",     "path": "Engine.Generic",          "fmt": {"bix": 56, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Particulate filter bank 2 outlet temperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "7D"}, "freq": 1,
+  "signals": [
+    {"id": "NOX_NTE_DEF",   "path": "Emissions.Generic", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "noyes" }, "name": "NTE deficiency for NOx active area"},
+    {"id": "NOX_NTE_CARVE", "path": "Emissions.Generic", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "noyes" }, "name": "Inside manufacturer-specific NOx NTE carve-out area"},
+    {"id": "NOX_NTE_OUT",   "path": "Emissions.Generic", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "noyes" }, "name": "Outside NOx control area"},
+    {"id": "NOX_NTE_IN",    "path": "Emissions.Generic", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Inside NOx control area"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "7E"}, "freq": 1,
   "signals": [
     {"id": "PM_NTE_DEF",   "path": "Emissions.Generic", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "noyes" }, "name": "NTE deficiency for PM active area"},
@@ -987,6 +1003,13 @@
     {"id": "PM11_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                   "unit": "noyes"  }, "name": "PM sensor bank 1, sensor 1 mass concentration supported", "hidden": true},
     {"id": "PM11",     "path": "Emissions.Generic",       "fmt": {"bix": 8,  "len": 16, "max": 819.1875, "div": 80, "unit": "scalar" }, "name": "PM mass concentration bank 1, sensor 1",                  "description": "Milligrams per cubic meter."},
     {"id": "PM21",     "path": "Emissions.Generic",       "fmt": {"bix": 24, "len": 16, "max": 819.1875, "div": 80, "unit": "scalar" }, "name": "PM mass concentration bank 2, sensor 1",                  "description": "Milligrams per cubic meter."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "87"}, "freq": 1,
+  "signals": [
+    {"id": "MAP_B_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                     "unit": "noyes"      }, "name": "Intake manifold absolute pressure B supported", "hidden": true},
+    {"id": "MAP_A_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                     "unit": "noyes"      }, "name": "Intake manifold absolute pressure A supported", "hidden": true},
+    {"id": "MAP_A",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 2047.96875, "div": 32, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure A"},
+    {"id": "MAP_B",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 2047.96875, "div": 32, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure B"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "88"}, "freq": 3600,
   "signals": [
@@ -1239,6 +1262,28 @@
     {"id": "NOX_EO",     "path": "Emissions.Generic",       "fmt": {"bix": 8,  "len": 16, "max": 6.5535, "div": 10000, "nullmax": 6.5535, "unit": "gramsPerSecond" }, "name": "Engine-out NOx mass emission rate"},
     {"id": "NOX_TP",     "path": "Emissions.Generic",       "fmt": {"bix": 24, "len": 16, "max": 6.5535, "div": 10000, "nullmax": 6.5535, "unit": "gramsPerSecond" }, "name": "Tailpipe NOx mass emission rate"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "98"}, "freq": 1,
+  "signals": [
+    {"id": "EGT18_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 4,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 1, sensor 8 supported", "hidden": true},
+    {"id": "EGT17_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 1, sensor 7 supported", "hidden": true},
+    {"id": "EGT16_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 1, sensor 6 supported", "hidden": true},
+    {"id": "EGT15_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 1, sensor 5 supported", "hidden": true},
+    {"id": "EGT15",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 1, sensor 5"},
+    {"id": "EGT16",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 1, sensor 6"},
+    {"id": "EGT17",     "path": "Engine.Generic",          "fmt": {"bix": 40, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 1, sensor 7"},
+    {"id": "EGT18",     "path": "Engine.Generic",          "fmt": {"bix": 56, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 1, sensor 8"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "99"}, "freq": 1,
+  "signals": [
+    {"id": "EGT28_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 4,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 2, sensor 8 supported", "hidden": true},
+    {"id": "EGT27_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 2, sensor 7 supported", "hidden": true},
+    {"id": "EGT26_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 2, sensor 6 supported", "hidden": true},
+    {"id": "EGT25_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                                         "unit": "noyes"   }, "name": "Exhaust gas temperature bank 2, sensor 5 supported", "hidden": true},
+    {"id": "EGT25",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 2, sensor 5"},
+    {"id": "EGT26",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 2, sensor 6"},
+    {"id": "EGT27",     "path": "Engine.Generic",          "fmt": {"bix": 40, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 2, sensor 7"},
+    {"id": "EGT28",     "path": "Engine.Generic",          "fmt": {"bix": 56, "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature bank 2, sensor 8"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "9A"}, "freq": 0.25,
   "signals": [
     {"id": "EHEV_MODE_SUP",  "path": "Battery.Generic.Internal", "fmt": {"bix": 4,  "len": 1,  "max": 1,                                                "unit": "noyes" }, "name": "Enhanced Hybrid/EV Vehicle Charging State supported?", "hidden": true},
@@ -1406,6 +1451,11 @@
     {"id": "NOXC23",     "path": "Emissions.Generic",       "fmt": {"bix": 40, "len": 16, "max": 65535, "nullmax": 65535, "unit": "scalar" }, "name": "Corrected NOx concentration bank 2, sensor 3",        "description": "Parts per million."},
     {"id": "NOXC24",     "path": "Emissions.Generic",       "fmt": {"bix": 56, "len": 16, "max": 65535, "nullmax": 65535, "unit": "scalar" }, "name": "Corrected NOx concentration bank 2, sensor 4",        "description": "Parts per million."}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "A9"}, "freq": 1,
+  "signals": [
+    {"id": "ABS_DISABLED_SUP", "path": "Engine.Generic.AuxInputs.Internal", "fmt": {"bix": 7,  "len": 1, "max": 1, "unit": "noyes" }, "name": "ABS disable switch supported", "hidden": true},
+    {"id": "ABS_DISABLED",     "path": "Engine.Generic.AuxInputs",          "fmt": {"bix": 15, "len": 1, "max": 1, "unit": "noyes" }, "name": "ABS disabled"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "AA"}, "freq": 0.25,
   "signals": [
     {"id": "V_SET", "path": "Movement.Generic", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Maximum current vehicle speed limit"}
@@ -1429,6 +1479,15 @@
     {"id": "DEFA_MODE_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                                               "unit": "noyes"            }, "name": "DEF doser A dosing mode supported",         "hidden": true},
     {"id": "DEFA_MODE",     "path": "Emissions.Generic",       "fmt": {"bix": 8,  "len": 8,  "max": 255,                             "nullmax": 254, "unit": "scalar"           }, "name": "DEF doser A dosing mode",                   "description": "0 means the dosing system is off. 1 to 253 are manufacturer-specific modes. 254 (error, not dosing) and 255 (not available) read as no value."},
     {"id": "DEFA_MAX",      "path": "Emissions.Generic",       "fmt": {"bix": 16, "len": 16, "max": 19.6605, "mul": 3, "div": 10000,                 "unit": "kilogramsPerHour" }, "name": "DEF doser A maximum dosing rate"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "AD"}, "freq": 1,
+  "signals": [
+    {"id": "CKCB_P_WR_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 3,  "len": 1,  "max": 1,     "unit": "noyes" }, "name": "Crankcase pressure sensor B wide range supported", "hidden": true},
+    {"id": "CKC_P_WR_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 4,  "len": 1,  "max": 1,     "unit": "noyes" }, "name": "Crankcase pressure sensor A wide range supported", "hidden": true},
+    {"id": "CKCB_P_SUP",    "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1,  "max": 1,     "unit": "noyes" }, "name": "Crankcase pressure sensor B supported",            "hidden": true},
+    {"id": "CKC_OSEP_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,     "unit": "noyes" }, "name": "Centrifugal crankcase oil separator supported",    "hidden": true},
+    {"id": "CKC_P_SUP",     "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,     "unit": "noyes" }, "name": "Crankcase pressure sensor A supported",            "hidden": true},
+    {"id": "CKC_OSEP_RPM",  "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 65535, "unit": "rpm"   }, "name": "Crankcase oil separator speed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "AE"}, "freq": 1,
   "signals": [
@@ -1961,6 +2020,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "DA"}, "freq": 1,
   "signals": [
     {"id": "HVESS_CURR", "path": "Battery.Generic", "fmt": { "len": 32, "max": 7730941.1292000003, "min": -7730941.1327999998, "mul": 36, "div": 10000, "sign": true, "unit": "amps" }, "name": "HV battery current over the last second", "description": "Charge over the last second, 0.000001 Ah/s per bit, shown as average current. Positive is charging."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"01": "DB"}, "freq": 1,
+  "signals": [
+    {"id": "ODO_ESS", "path": "Trips.Generic", "fmt": { "len": 32, "max": 429496729.5, "div": 10, "unit": "kilometers" }, "name": "Energy storage total odometer", "description": "Distance the energy storage system has been used for, driving or powering things off the vehicle."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "DC"}, "freq": 60,
   "signals": [
