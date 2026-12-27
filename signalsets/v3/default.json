@@ -637,8 +637,8 @@
   "signals": [
     {"id": "MAFB_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                    "unit": "noyes"          }, "name": "MAF Sensor B supported", "hidden": true},
     {"id": "MAFA_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                    "unit": "noyes"          }, "name": "MAF Sensor A supported", "hidden": true},
-    {"id": "MAFA",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 2047.9687, "div": 32, "unit": "gramsPerSecond" }, "name": "Mass Air Flow Sensor A", "suggestedMetric": "massAirFlow"},
-    {"id": "MAFB",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 2047.9687, "div": 32, "unit": "gramsPerSecond" }, "name": "Mass Air Flow Sensor B", "suggestedMetric": "massAirFlow"}
+    {"id": "MAFA",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 2047.9688, "div": 32, "unit": "gramsPerSecond" }, "name": "Mass Air Flow Sensor A", "suggestedMetric": "massAirFlow"},
+    {"id": "MAFB",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 2047.9688, "div": 32, "unit": "gramsPerSecond" }, "name": "Mass Air Flow Sensor B", "suggestedMetric": "massAirFlow"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "67"}, "freq": 1,
   "signals": [
@@ -757,10 +757,10 @@
     {"id": "BP_A_SUP",     "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1,  "max": 1,                    "unit": "noyes"      }, "name": "Boost pressure A control status supported", "hidden": true},
     {"id": "BP_A_ACT_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                    "unit": "noyes"      }, "name": "Boost pressure A supported",                "hidden": true},
     {"id": "BP_A_CMD_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                    "unit": "noyes"      }, "name": "Commanded boost pressure A supported",      "hidden": true},
-    {"id": "BP_A_CMD",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Commanded boost pressure A",                "description": "Turbocharger/supercharger A commanded boost pressure."},
-    {"id": "BP_A_ACT",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Boost pressure sensor A",                   "suggestedMetric": "absoluteBoostPressure",                             "description": "Actual turbocharger/supercharger A boost pressure."},
-    {"id": "BP_B_CMD",     "path": "Engine.Generic",          "fmt": {"bix": 40, "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Commanded boost pressure B",                "description": "Turbocharger/supercharger B commanded boost pressure."},
-    {"id": "BP_B_ACT",     "path": "Engine.Generic",          "fmt": {"bix": 56, "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Boost pressure sensor B",                   "description": "Actual turbocharger/supercharger B boost pressure."},
+    {"id": "BP_A_CMD",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 2047.9688, "div": 32, "unit": "kilopascal" }, "name": "Commanded boost pressure A",                "description": "Turbocharger/supercharger A commanded boost pressure."},
+    {"id": "BP_A_ACT",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 2047.9688, "div": 32, "unit": "kilopascal" }, "name": "Boost pressure sensor A",                   "suggestedMetric": "absoluteBoostPressure",                             "description": "Actual turbocharger/supercharger A boost pressure."},
+    {"id": "BP_B_CMD",     "path": "Engine.Generic",          "fmt": {"bix": 40, "len": 16, "max": 2047.9688, "div": 32, "unit": "kilopascal" }, "name": "Commanded boost pressure B",                "description": "Turbocharger/supercharger B commanded boost pressure."},
+    {"id": "BP_B_ACT",     "path": "Engine.Generic",          "fmt": {"bix": 56, "len": 16, "max": 2047.9688, "div": 32, "unit": "kilopascal" }, "name": "Boost pressure sensor B",                   "description": "Actual turbocharger/supercharger B boost pressure."},
     {"id": "BP_B", "path": "Engine.Generic.Internal", "name": "Boost pressure B control status", "fmt": {"bix": 76, "len": 2, "map": {
           "1": { "description": "Open loop",   "value": "BP_B_OL" },
           "2": { "description": "Closed loop", "value": "BP_B_CL" },
@@ -1008,8 +1008,8 @@
   "signals": [
     {"id": "MAP_B_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                    "unit": "noyes"      }, "name": "Intake manifold absolute pressure B supported", "hidden": true},
     {"id": "MAP_A_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                    "unit": "noyes"      }, "name": "Intake manifold absolute pressure A supported", "hidden": true},
-    {"id": "MAP_A",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure A"},
-    {"id": "MAP_B",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 2047.9687, "div": 32, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure B"}
+    {"id": "MAP_A",     "path": "Engine.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 2047.9688, "div": 32, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure A"},
+    {"id": "MAP_B",     "path": "Engine.Generic",          "fmt": {"bix": 24, "len": 16, "max": 2047.9688, "div": 32, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure B"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "88"}, "freq": 3600,
   "signals": [
@@ -1111,10 +1111,10 @@
     {"id": "O2S12_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 24,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 1, sensor 2"},
     {"id": "O2S21_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 40,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 2, sensor 1"},
     {"id": "O2S22_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 56,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 2, sensor 2"},
-    {"id": "LAMBDA11",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 72,  "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 1"},
-    {"id": "LAMBDA12",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 88,  "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 2"},
-    {"id": "LAMBDA21",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 104, "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 1"},
-    {"id": "LAMBDA22",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 120, "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 2"}
+    {"id": "LAMBDA11",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 72,  "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 1"},
+    {"id": "LAMBDA12",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 88,  "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 2"},
+    {"id": "LAMBDA21",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 104, "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 1"},
+    {"id": "LAMBDA22",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 120, "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "8D"}, "freq": 0.25,
   "signals": [
@@ -1338,10 +1338,10 @@
     {"id": "O2S14_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 24,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 1, sensor 4"},
     {"id": "O2S23_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 40,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 2, sensor 3"},
     {"id": "O2S24_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 56,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 2, sensor 4"},
-    {"id": "LAMBDA13",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 72,  "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 3"},
-    {"id": "LAMBDA14",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 88,  "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 4"},
-    {"id": "LAMBDA23",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 104, "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 3"},
-    {"id": "LAMBDA24",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 120, "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 4"}
+    {"id": "LAMBDA13",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 72,  "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 3"},
+    {"id": "LAMBDA14",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 88,  "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 4"},
+    {"id": "LAMBDA23",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 104, "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 3"},
+    {"id": "LAMBDA24",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 120, "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 4"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "9D"}, "freq": 0.25,
   "signals": [
@@ -1388,7 +1388,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "A2"}, "freq": 0.25,
   "signals": [
-    {"id": "CYL_RATE", "path": "Engine.Generic", "fmt": { "len": 16, "max": 2047.9687, "div": 32, "unit": "milligramsPerStroke" }, "name": "Cylinder fuel rate"}
+    {"id": "CYL_RATE", "path": "Engine.Generic", "fmt": { "len": 16, "max": 2047.9688, "div": 32, "unit": "milligramsPerStroke" }, "name": "Cylinder fuel rate"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "A3"}, "freq": 1,
   "signals": [
@@ -1398,9 +1398,9 @@
     {"id": "EVAP_B_VP_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system vapor pressure B supported",            "hidden": true},
     {"id": "EVAP_A_VPW_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system vapor pressure A wide range supported", "hidden": true},
     {"id": "EVAP_A_VP_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system vapor pressure A supported",            "hidden": true},
-    {"id": "EVAP_A_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 8.1917, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure A"},
+    {"id": "EVAP_A_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 8.1918, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure A"},
     {"id": "EVAP_A_VPW",     "path": "Fuel.Generic",            "fmt": {"bix": 24, "len": 16, "max": 65.534, "min": -65.536, "div": 500,  "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure A, wide range"},
-    {"id": "EVAP_B_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 40, "len": 16, "max": 8.1917, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure B"},
+    {"id": "EVAP_B_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 40, "len": 16, "max": 8.1918, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure B"},
     {"id": "EVAP_B_VPW",     "path": "Fuel.Generic",            "fmt": {"bix": 56, "len": 16, "max": 65.534, "min": -65.536, "div": 500,  "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure B, wide range"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "A4"}, "freq": 0.25,
@@ -1467,7 +1467,7 @@
     {"id": "FTP_AF_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1,  "max": 1,                                                        "unit": "noyes"      }, "name": "Alternative fuel tank pressure supported",            "hidden": true},
     {"id": "FRT_AF_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                                                        "unit": "noyes"      }, "name": "Alternative fuel rail temperature supported",         "hidden": true},
     {"id": "FRP_AF_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                                                        "unit": "noyes"      }, "name": "Alternative fuel rail pressure supported",            "hidden": true},
-    {"id": "FRP_AF",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 2047.9687,                        "div": 32,              "unit": "kilopascal" }, "name": "Alternative fuel rail pressure"},
+    {"id": "FRP_AF",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 2047.9688,                        "div": 32,              "unit": "kilopascal" }, "name": "Alternative fuel rail pressure"},
     {"id": "FRT_AF",      "path": "Fuel.Generic",            "fmt": {"bix": 24, "len": 8,  "max": 215,       "min": -40,                       "add": -40,  "unit": "celsius"    }, "name": "Alternative fuel rail temperature"},
     {"id": "FTP_AF",      "path": "Fuel.Generic",            "fmt": {"bix": 32, "len": 16, "max": 8191.875,                         "div": 8,               "unit": "kilopascal" }, "name": "Alternative fuel tank pressure"},
     {"id": "FTPW_AF",     "path": "Fuel.Generic",            "fmt": {"bix": 48, "len": 16, "max": 65535,                                                    "unit": "kilopascal" }, "name": "Alternative fuel tank pressure, wide range"},
@@ -1493,7 +1493,7 @@
   "signals": [
     {"id": "EVAP_PPW_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system purge pressure wide range supported", "hidden": true},
     {"id": "EVAP_PP_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system purge pressure supported",            "hidden": true},
-    {"id": "EVAP_PP",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 8.1917, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system purge pressure"},
+    {"id": "EVAP_PP",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 8.1918, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system purge pressure"},
     {"id": "EVAP_PPW",     "path": "Fuel.Generic",            "fmt": {"bix": 24, "len": 16, "max": 65.534, "min": -65.536, "div": 500,  "sign": true, "unit": "kilopascal" }, "name": "Evap system purge pressure, wide range"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "AF"}, "freq": 1,
@@ -1521,10 +1521,10 @@
     {"id": "FUELSYS1_OL_FAULT", "path": "Fuel.Generic",            "fmt": {"bix": 13, "len": 1, "max": 1,                                                         "unit": "noyes"   }, "name": "Fuel system bank 1 in open loop due to a malfunction"},
     {"id": "FUELSYS1_CL",       "path": "Fuel.Generic",            "fmt": {"bix": 14, "len": 1, "max": 1,                                                         "unit": "noyes"   }, "name": "Fuel system bank 1 in closed loop"},
     {"id": "FUELSYS1_OL",       "path": "Fuel.Generic",            "fmt": {"bix": 15, "len": 1, "max": 1,                                                         "unit": "noyes"   }, "name": "Fuel system bank 1 in open loop"},
-    {"id": "SHRTFT1_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 16, "len": 8, "max": 99.2187, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Short term fuel trim bank 1, compression ignition"},
-    {"id": "LONGFT1_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 24, "len": 8, "max": 99.2187, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Long term fuel trim bank 1, compression ignition"},
-    {"id": "SHRTFT2_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 32, "len": 8, "max": 99.2187, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Short term fuel trim bank 2, compression ignition"},
-    {"id": "LONGFT2_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 40, "len": 8, "max": 99.2187, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Long term fuel trim bank 2, compression ignition"}
+    {"id": "SHRTFT1_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 16, "len": 8, "max": 99.2188, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Short term fuel trim bank 1, compression ignition"},
+    {"id": "LONGFT1_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 24, "len": 8, "max": 99.2188, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Long term fuel trim bank 1, compression ignition"},
+    {"id": "SHRTFT2_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 32, "len": 8, "max": 99.2188, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Short term fuel trim bank 2, compression ignition"},
+    {"id": "LONGFT2_CI",        "path": "Fuel.Generic",            "fmt": {"bix": 40, "len": 8, "max": 99.2188, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Long term fuel trim bank 2, compression ignition"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "B2"}, "freq": 60,
   "signals": [
@@ -1737,15 +1737,15 @@
     {"id": "HVESPC_MIN_SOC_SUP", "path": "Battery.Generic.Internal", "fmt": {"bix": 5,   "len": 1,  "max": 1,                    "unit": "noyes"   }, "name": "HV battery pack C recommended minimum state of charge supported", "hidden": true},
     {"id": "HVESPB_MIN_SOC_SUP", "path": "Battery.Generic.Internal", "fmt": {"bix": 6,   "len": 1,  "max": 1,                    "unit": "noyes"   }, "name": "HV battery pack B recommended minimum state of charge supported", "hidden": true},
     {"id": "HVESPA_MIN_SOC_SUP", "path": "Battery.Generic.Internal", "fmt": {"bix": 7,   "len": 1,  "max": 1,                    "unit": "noyes"   }, "name": "HV battery pack A recommended minimum state of charge supported", "hidden": true},
-    {"id": "HVESS_MIN_SOC",      "path": "Battery.Generic",          "fmt": {"bix": 8,   "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery recommended minimum state of charge"},
-    {"id": "HVESPA_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 24,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack A recommended minimum state of charge"},
-    {"id": "HVESPB_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 40,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack B recommended minimum state of charge"},
-    {"id": "HVESPC_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 56,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack C recommended minimum state of charge"},
-    {"id": "HVESPD_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 72,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack D recommended minimum state of charge"},
-    {"id": "HVESPE_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 88,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack E recommended minimum state of charge"},
-    {"id": "HVESPF_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 104, "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack F recommended minimum state of charge"},
-    {"id": "HVESPG_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 120, "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack G recommended minimum state of charge"},
-    {"id": "HVESPH_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 136, "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack H recommended minimum state of charge"}
+    {"id": "HVESS_MIN_SOC",      "path": "Battery.Generic",          "fmt": {"bix": 8,   "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery recommended minimum state of charge"},
+    {"id": "HVESPA_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 24,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack A recommended minimum state of charge"},
+    {"id": "HVESPB_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 40,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack B recommended minimum state of charge"},
+    {"id": "HVESPC_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 56,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack C recommended minimum state of charge"},
+    {"id": "HVESPD_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 72,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack D recommended minimum state of charge"},
+    {"id": "HVESPE_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 88,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack E recommended minimum state of charge"},
+    {"id": "HVESPF_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 104, "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack F recommended minimum state of charge"},
+    {"id": "HVESPG_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 120, "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack G recommended minimum state of charge"},
+    {"id": "HVESPH_MIN_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 136, "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack H recommended minimum state of charge"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "C1"}, "freq": 30,
   "signals": [
@@ -1757,15 +1757,15 @@
     {"id": "HVESPC_MAX_SOC_SUP", "path": "Battery.Generic.Internal", "fmt": {"bix": 5,   "len": 1,  "max": 1,                    "unit": "noyes"   }, "name": "HV battery pack C recommended maximum state of charge supported", "hidden": true},
     {"id": "HVESPB_MAX_SOC_SUP", "path": "Battery.Generic.Internal", "fmt": {"bix": 6,   "len": 1,  "max": 1,                    "unit": "noyes"   }, "name": "HV battery pack B recommended maximum state of charge supported", "hidden": true},
     {"id": "HVESPA_MAX_SOC_SUP", "path": "Battery.Generic.Internal", "fmt": {"bix": 7,   "len": 1,  "max": 1,                    "unit": "noyes"   }, "name": "HV battery pack A recommended maximum state of charge supported", "hidden": true},
-    {"id": "HVESS_MAX_SOC",      "path": "Battery.Generic",          "fmt": {"bix": 8,   "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery recommended maximum state of charge"},
-    {"id": "HVESPA_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 24,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack A recommended maximum state of charge"},
-    {"id": "HVESPB_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 40,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack B recommended maximum state of charge"},
-    {"id": "HVESPC_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 56,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack C recommended maximum state of charge"},
-    {"id": "HVESPD_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 72,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack D recommended maximum state of charge"},
-    {"id": "HVESPE_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 88,  "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack E recommended maximum state of charge"},
-    {"id": "HVESPF_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 104, "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack F recommended maximum state of charge"},
-    {"id": "HVESPG_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 120, "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack G recommended maximum state of charge"},
-    {"id": "HVESPH_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 136, "len": 16, "max": 102.3984, "div": 640, "unit": "percent" }, "name": "HV battery pack H recommended maximum state of charge"}
+    {"id": "HVESS_MAX_SOC",      "path": "Battery.Generic",          "fmt": {"bix": 8,   "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery recommended maximum state of charge"},
+    {"id": "HVESPA_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 24,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack A recommended maximum state of charge"},
+    {"id": "HVESPB_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 40,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack B recommended maximum state of charge"},
+    {"id": "HVESPC_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 56,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack C recommended maximum state of charge"},
+    {"id": "HVESPD_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 72,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack D recommended maximum state of charge"},
+    {"id": "HVESPE_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 88,  "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack E recommended maximum state of charge"},
+    {"id": "HVESPF_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 104, "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack F recommended maximum state of charge"},
+    {"id": "HVESPG_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 120, "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack G recommended maximum state of charge"},
+    {"id": "HVESPH_MAX_SOC",     "path": "Battery.Generic",          "fmt": {"bix": 136, "len": 16, "max": 102.3985, "div": 640, "unit": "percent" }, "name": "HV battery pack H recommended maximum state of charge"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "C2"}, "freq": 3600,
   "signals": [
@@ -1880,10 +1880,10 @@
     {"id": "O2S16_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 24,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 1, sensor 6"},
     {"id": "O2S25_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 40,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 2, sensor 5"},
     {"id": "O2S26_PCT",     "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 56,  "len": 16, "max": 100,    "mul": 100, "div": 65535, "unit": "percent" }, "name": "O2 concentration bank 2, sensor 6"},
-    {"id": "LAMBDA15",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 72,  "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 5"},
-    {"id": "LAMBDA16",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 88,  "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 6"},
-    {"id": "LAMBDA25",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 104, "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 5"},
-    {"id": "LAMBDA26",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 120, "len": 16, "max": 7.9998,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 6"}
+    {"id": "LAMBDA15",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 72,  "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 5"},
+    {"id": "LAMBDA16",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 88,  "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 1, sensor 6"},
+    {"id": "LAMBDA25",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 104, "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 5"},
+    {"id": "LAMBDA26",      "path": "Engine.Generic.OxygenSensors", "fmt": {"bix": 120, "len": 16, "max": 7.9999,             "div": 8192,  "unit": "scalar"  }, "name": "O2 sensor lambda bank 2, sensor 6"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "CB"}, "freq": 1,
   "signals": [
@@ -1936,9 +1936,9 @@
     {"id": "EVAP_D_VP_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 5,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system vapor pressure D supported",            "hidden": true},
     {"id": "EVAP_C_VPW_SUP", "path": "Engine.Generic.Internal", "fmt": {"bix": 6,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system vapor pressure C wide range supported", "hidden": true},
     {"id": "EVAP_C_VP_SUP",  "path": "Engine.Generic.Internal", "fmt": {"bix": 7,  "len": 1,  "max": 1,                                                 "unit": "noyes"      }, "name": "Evap system vapor pressure C supported",            "hidden": true},
-    {"id": "EVAP_C_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 8.1917, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure C"},
+    {"id": "EVAP_C_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 8,  "len": 16, "max": 8.1918, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure C"},
     {"id": "EVAP_C_VPW",     "path": "Fuel.Generic",            "fmt": {"bix": 24, "len": 16, "max": 65.534, "min": -65.536, "div": 500,  "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure C, wide range"},
-    {"id": "EVAP_D_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 40, "len": 16, "max": 8.1917, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure D"},
+    {"id": "EVAP_D_VP",      "path": "Fuel.Generic",            "fmt": {"bix": 40, "len": 16, "max": 8.1918, "min": -8.192,  "div": 4000, "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure D"},
     {"id": "EVAP_D_VPW",     "path": "Fuel.Generic",            "fmt": {"bix": 56, "len": 16, "max": 65.534, "min": -65.536, "div": 500,  "sign": true, "unit": "kilopascal" }, "name": "Evap system vapor pressure D, wide range"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "CF"}, "freq": 1,
@@ -1979,7 +1979,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "D4"}, "freq": 1,
   "signals": [
-    {"id": "HVESS_ENER", "path": "Battery.Generic", "fmt": { "len": 32, "max": 7730.9411, "min": -7730.9411, "mul": 36, "div": 10000000, "sign": true, "unit": "kilowatts" }, "name": "HV battery power over the last second", "description": "Energy over the last second, 0.000001 Wh/s per bit, shown as average power. Positive is charging."}
+    {"id": "HVESS_ENER", "path": "Battery.Generic", "fmt": { "len": 32, "max": 7730.9412, "min": -7730.9412, "mul": 36, "div": 10000000, "sign": true, "unit": "kilowatts" }, "name": "HV battery power over the last second", "description": "Energy over the last second, 0.000001 Wh/s per bit, shown as average power. Positive is charging."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "D5"}, "freq": 1,
   "signals": [
@@ -1990,7 +1990,7 @@
     {"id": "FC_VOLT",           "path": "Battery.Generic",          "fmt": {"bix": 8,  "len": 16, "max": 3276.75,                 "div": 20,     "unit": "volts"          }, "name": "Fuel cell system voltage"},
     {"id": "FC_FUEL_RATE",      "path": "Battery.Generic",          "fmt": {"bix": 24, "len": 16, "max": 32.7675,                 "div": 2000,   "unit": "gramsPerSecond" }, "name": "Fuel cell fuel consumption"},
     {"id": "FC_CUMUL_CURR",     "path": "Battery.Generic",          "fmt": {"bix": 40, "len": 16, "max": 4718.52,      "mul": 72, "div": 1000,   "unit": "amps"           }, "name": "Fuel cell current over the last second", "description": "Charge over the last second, 0.02 mAh/s per bit, shown as average current."},
-    {"id": "FC_CUMUL_ENER",     "path": "Battery.Generic",          "fmt": {"bix": 56, "len": 32, "max": 1546188.2261, "mul": 36, "div": 100000, "unit": "kilowatts"      }, "name": "Fuel cell power over the last second",   "description": "Energy over the last second, 0.0001 Wh/s per bit, shown as average power."}
+    {"id": "FC_CUMUL_ENER",     "path": "Battery.Generic",          "fmt": {"bix": 56, "len": 32, "max": 1546188.2262, "mul": 36, "div": 100000, "unit": "kilowatts"      }, "name": "Fuel cell power over the last second",   "description": "Energy over the last second, 0.0001 Wh/s per bit, shown as average power."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "D6"}, "freq": 30,
   "signals": [
@@ -2015,11 +2015,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "D9"}, "freq": 3600,
   "signals": [
-    {"id": "CALCULATED_ESS_CAP", "path": "Battery.Generic", "fmt": { "len": 32, "max": 4294967.2949, "div": 1000, "unit": "kilowattHours" }, "name": "HV battery calculated usable energy"}
+    {"id": "CALCULATED_ESS_CAP", "path": "Battery.Generic", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "HV battery calculated usable energy"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "DA"}, "freq": 1,
   "signals": [
-    {"id": "HVESS_CURR", "path": "Battery.Generic", "fmt": { "len": 32, "max": 7730941.1292, "min": -7730941.1327, "mul": 36, "div": 10000, "sign": true, "unit": "amps" }, "name": "HV battery current over the last second", "description": "Charge over the last second, 0.000001 Ah/s per bit, shown as average current. Positive is charging."}
+    {"id": "HVESS_CURR", "path": "Battery.Generic", "fmt": { "len": 32, "max": 7730941.1292, "min": -7730941.1328, "mul": 36, "div": 10000, "sign": true, "unit": "amps" }, "name": "HV battery current over the last second", "description": "Charge over the last second, 0.000001 Ah/s per bit, shown as average current. Positive is charging."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"01": "DB"}, "freq": 1,
   "signals": [
